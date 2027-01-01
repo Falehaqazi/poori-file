@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "HP": "Himachal Pradesh, Health Benefit Package 2022 list for PM-JAY, mandatory documents columns",
+    "KL22": "Kerala State Health Agency, circular on day-care claims, 22 July 2020",
+    "KL4": "Kerala State Health Agency, PM-JAY treatment guidelines circular 4, September 2020",
+    "KL10": "Kerala State Health Agency, PM-JAY treatment guidelines, 6 October 2020",
+    "KLO": "Kerala State Health Agency, Claim adjudicators' orientation, July 2020",
+    "NHA": "National Health Authority, Claims Adjudication Manual 2.0"
+  },
+  "packages": {
+    "MG072A": {
+      "name": {"en": "Haemodialysis", "hi": "डायलिसिस"},
+      "diagnosis": ["kidney", "renal", "ckd", "esrd", "aki"],
+      "preauth": [["clinical_notes", "HP"], ["any_report", "HP"]],
+      "claim": [["icp", "HP"], ["dialysis_chart", "KL22"], ["any_report", "HP"], ["discharge", "HP"]]
+    },
+    "MG001A": {
+      "name": {"en": "Fever (acute febrile illness)", "hi": "तेज़ बुखार"},
+      "diagnosis": ["fever", "febrile", "pyrexia", "viral"],
+      "preauth": [["clinical_notes", "HP"], ["cbc", "HP"], ["esr", "HP"], ["smear", "HP"], ["lft", "HP"]],
+      "claim": [["icp", "HP"], ["treatment", "HP"], ["any_report", "HP"], ["discharge", "HP"]]
+    },
+    "MG004A": {
+      "name": {"en": "Dengue fever", "hi": "डेंगू"},
+      "diagnosis": ["dengue"],
+      "preauth": [["clinical_notes", "KL4"], ["cbc", "KL4"], ["ns1", "KL4"], ["smear", "KL4"]],
+      "claim": [["icp", "KL4"], ["treatment", "HP"], ["cbc", "KL4"], ["discharge", "KL4"]]
+    },
+    "ER003A": {
+      "name": {"en": "Animal bite", "hi": "जानवर का काटना"},
+      "diagnosis": ["bite"],
+      "preauth": [["clinical_notes", "HP"], ["bite_photo", "HP"]],
+      "claim": [["clinical_notes", "HP"], ["icp", "HP"], ["vaccine_bill", "HP"], ["acknowledgement", "HP"]]
+    },
+    "SG032A": {
+      "name": {"en": "Piles surgery (without stapler)", "hi": "बवासीर का ऑपरेशन"},
+      "diagnosis": ["piles", "haemorrhoid", "hemorrhoid"],
+      "preauth": [["clinical_notes", "KL10"], ["proctoscopy", "KL10"]],
+      "claim": [["icp", "KL10"], ["ot_notes", "KL10"], ["surgery_photo", "KL10"], ["discharge", "KL10"]]
+    }
+  }
+}

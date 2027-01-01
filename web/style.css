@@ -1,0 +1,40 @@
+:root { --ink:#20242c; --soft:#5d6470; --line:#d9d4c7; --page:#f4f1e8; --card:#fffdf8; --file:#c98a1b; --file-soft:#f3e2bf; --go:#1f4e79;
+  --fix:#a8281c; --fix-bg:#fbeae6; --look:#8a5a00; --look-bg:#fdf3d9; --ok:#23663f; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:var(--page); color:var(--ink); font:17px/1.55 "Noto Sans","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,sans-serif; }
+header, main, footer { max-width:760px; margin:0 auto; padding:0 16px; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding-block:16px; }
+h1 { font-size:1.65rem; line-height:1.2; margin:0; } h1 small { font-size:.95rem; font-weight:500; color:var(--soft); }
+h2 { font-size:1.45rem; line-height:1.35; margin:20px 0 6px; } h3 { font-size:1.05rem; margin:24px 0 8px; }
+button, select, .add { font:inherit; color:inherit; min-height:48px; border-radius:8px; border:1px solid var(--line); background:var(--card); padding:9px 14px; cursor:pointer; }
+button:focus-visible, select:focus-visible, .add:focus-within, summary:focus-visible { outline:3px solid var(--file); outline-offset:2px; }
+.langs { display:flex; gap:4px; } .langs button { min-height:42px; padding:4px 12px; }
+[aria-pressed=true] { background:var(--ink); color:#fff; border-color:var(--ink); }
+.notice { color:var(--soft); font-size:.92rem; margin:0 0 14px; }
+.lead { font-size:1.15rem; margin:6px 0 18px; }
+.field { display:block; font-weight:600; } .field select { display:block; width:100%; margin-top:6px; font-weight:400; }
+.stages { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; }
+/* the list of papers sits on a file folder with a tab */
+.needs { position:relative; background:var(--file-soft); border-radius:0 10px 10px 10px; padding:12px 16px; margin:34px 0 16px; }
+.needs::before { content:""; position:absolute; left:0; top:-14px; width:120px; height:15px; background:var(--file-soft); border-radius:8px 12px 0 0; }
+.needs p { margin:0 0 4px; font-weight:600; } .needs ul { margin:0; padding-left:20px; } .needs small { display:block; margin-top:8px; font-size:.84rem; line-height:1.45; color:#5b4a26; }
+.add { display:flex; align-items:center; justify-content:center; background:var(--go); color:#fff; border:0; font-weight:600; font-size:1.12rem; min-height:62px; }
+input[type=file] { position:absolute; opacity:0; width:1px; height:1px; }
+.hint { color:var(--soft); font-size:.93rem; margin:8px 0 0; } .or { font-weight:600; margin:22px 0 8px; }
+.samples { display:grid; grid-template-columns:1fr 1fr; gap:10px; } .samples button { text-align:left; } .samples span { display:block; font-size:.92rem; color:var(--soft); }
+#status { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:18px 0; }
+.caution { color:var(--soft); margin:0 0 14px; }
+.item { display:grid; grid-template-columns:minmax(0,1fr) max-content; gap:12px; background:var(--card); border:1px solid var(--line); border-left:7px solid; border-radius:8px; padding:12px 14px; margin:0 0 10px; }
+.item p { margin:0; overflow-wrap:anywhere; } .item small { display:block; color:var(--soft); font-size:.8rem; line-height:1.4; margin-top:6px; }
+.fix { border-left-color:var(--fix); background:var(--fix-bg); } .look { border-left-color:var(--file); background:var(--look-bg); }
+.group { margin:18px 0 8px; font-weight:700; } #fix .group { color:var(--fix); } #look .group { color:var(--look); }
+.thumbs { display:flex; gap:6px; } .thumbs button { width:60px; height:80px; } .thumbs button, #papers button { padding:0; min-height:0; overflow:hidden; border-radius:5px; } .thumbs img { width:58px; height:78px; object-fit:cover; object-position:top; display:block; }
+details { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin-top:16px; } summary { cursor:pointer; font-weight:600; color:var(--ok); min-height:28px; } details ul { margin:8px 0 4px; padding-left:20px; }
+#papers { display:grid; grid-template-columns:repeat(auto-fill,minmax(112px,1fr)); gap:10px; } #papers img { width:100%; height:140px; object-fit:cover; object-position:top; display:block; }
+#papers span { display:block; font-size:.82rem; line-height:1.35; padding:6px 8px; } #papers .odd { border:2px solid var(--file); }
+.row { display:flex; flex-wrap:wrap; gap:8px; margin:22px 0; } #again { background:var(--go); color:#fff; border-color:var(--go); }
+dialog { border:0; border-radius:10px; padding:10px; max-width:min(94vw,900px); } dialog img { width:100%; display:block; margin-bottom:8px; } dialog::backdrop { background:rgb(20 20 20 / .7); }
+footer { color:var(--soft); font-size:.92rem; padding-block:10px 32px; }
+@media (max-width:480px) { .samples { grid-template-columns:1fr; } }
+@media print { header .langs, .notice, .row, .thumbs, #papers, h3, footer, #ok { display:none; } body { background:#fff; } }

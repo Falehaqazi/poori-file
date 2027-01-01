@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poori File: check a claim file before you send it</title>
+<meta name="description" content="Finds missing papers and details that do not match in an Ayushman claim file, in Hindi or English.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><span lang="hi">पूरी फ़ाइल</span> <small>Poori File</small></h1>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="hi" aria-pressed="true">हिंदी</button><button data-lang="en" aria-pressed="false">English</button>
+  </div>
+</header>
+<main>
+  <p class="notice" data-t="demo"></p>
+  <section id="start">
+    <p class="lead" data-t="lead"></p>
+    <label class="field"><span data-t="which"></span><select id="package"></select></label>
+    <div class="stages" role="group">
+      <button data-stage="claim" aria-pressed="true" data-t="claim"></button>
+      <button data-stage="preauth" aria-pressed="false" data-t="preauth"></button>
+    </div>
+    <div class="needs"><p data-t="needs"></p><ul id="needs"></ul><small data-t="source"></small></div>
+    <label class="add" id="add"><input type="file" accept="image/*" multiple id="photos"><span data-t="add"></span></label>
+    <p class="hint" data-t="printed"></p>
+    <p class="or" data-t="samples"></p>
+    <div class="samples">
+      <button data-sample="gaps"><b data-t="s_gaps"></b><span data-t="s_gaps2"></span></button>
+      <button data-sample="full"><b data-t="s_full"></b><span data-t="s_full2"></span></button>
+    </div>
+  </section>
+  <p id="status" role="status" hidden></p>
+  <section id="result" hidden>
+    <h2 id="sum"></h2>
+    <p class="caution" data-t="caution"></p>
+    <div id="fix"></div>
+    <div id="look"></div>
+    <details id="ok"><summary></summary><ul></ul></details>
+    <h3 data-t="papers"></h3>
+    <div id="papers"></div>
+    <div class="row"><button id="print" data-t="print"></button><button id="again" data-t="again"></button></div>
+  </section>
+</main>
+<footer><p data-t="private"></p></footer>
+<dialog id="big"><img alt=""><button data-t="close"></button></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

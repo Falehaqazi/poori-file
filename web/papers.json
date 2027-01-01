@@ -1,0 +1,78 @@
+{
+ "clinical_notes": [
+  "क्लिनिकल नोट्स (भर्ती के नोट्स)",
+  "Clinical notes"
+ ],
+ "icp": [
+  "रोज़ के वार्ड नोट्स (इनडोर केस पेपर)",
+  "Daily ward notes (indoor case papers)"
+ ],
+ "treatment": [
+  "दवाओं का चार्ट",
+  "Treatment chart"
+ ],
+ "discharge": [
+  "डिस्चार्ज समरी",
+  "Discharge summary"
+ ],
+ "dialysis_chart": [
+  "डायलिसिस चार्ट",
+  "Dialysis chart"
+ ],
+ "any_report": [
+  "जाँच की रिपोर्ट",
+  "Test reports"
+ ],
+ "cbc": [
+  "CBC रिपोर्ट",
+  "CBC report"
+ ],
+ "esr": [
+  "ESR रिपोर्ट",
+  "ESR report"
+ ],
+ "smear": [
+  "पेरिफेरल स्मीयर रिपोर्ट",
+  "Peripheral smear report"
+ ],
+ "lft": [
+  "LFT रिपोर्ट",
+  "LFT report"
+ ],
+ "kft": [
+  "KFT रिपोर्ट",
+  "KFT report"
+ ],
+ "ns1": [
+  "डेंगू NS1 रिपोर्ट",
+  "Dengue NS1 report"
+ ],
+ "ot_notes": [
+  "ऑपरेशन नोट्स",
+  "Operation notes"
+ ],
+ "surgery_photo": [
+  "ऑपरेशन के समय की फोटो",
+  "Photo during surgery"
+ ],
+ "bite_photo": [
+  "काटने के घाव की फोटो",
+  "Photo of the bite"
+ ],
+ "proctoscopy": [
+  "प्रोक्टोस्कोपी रिपोर्ट",
+  "Proctoscopy report"
+ ],
+ "vaccine_bill": [
+  "वैक्सीन का बिल या बारकोड",
+  "Vaccine bill or barcode"
+ ],
+ "acknowledgement": [
+  "मरीज़ के हस्ताक्षर या अंगूठे वाला पेपर",
+  "Paper with the patient's signature or thumbprint"
+ ],
+ "other": [
+  "दूसरा पेपर",
+  "Other paper"
+ ]
+}

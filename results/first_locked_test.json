@@ -1,0 +1,9693 @@
+{
+ "summary": {
+  "files": 100,
+  "pages": 433,
+  "mistakes": 138,
+  "named_exactly": 118,
+  "sent_to_a_person": 19,
+  "missed_silently": 1,
+  "false_alarms": 1,
+  "files_with_false_alarm": 1,
+  "clean_files": 25,
+  "clean_files_with_false_alarm": 0,
+  "look_items_per_file": 2.36,
+  "pages_named_wrong": 0,
+  "pages_not_recognised": 32,
+  "missing_papers": 20,
+  "missing_papers_simple_checklist_caught": 20,
+  "simple_checklist_called_missing_but_there": 34,
+  "by_kind_fix_look_silent": {
+   "diagnosis": [
+    33,
+    3,
+    0
+   ],
+   "missing": [
+    13,
+    7,
+    0
+   ],
+   "no_reg": [
+    19,
+    0,
+    0
+   ],
+   "age": [
+    14,
+    3,
+    0
+   ],
+   "name": [
+    17,
+    1,
+    1
+   ],
+   "day_missing": [
+    6,
+    2,
+    0
+   ],
+   "discharge_gap": [
+    8,
+    2,
+    0
+   ],
+   "continue_all": [
+    6,
+    0,
+    0
+   ],
+   "doses": [
+    1,
+    0,
+    0
+   ],
+   "post_vitals": [
+    0,
+    1,
+    0
+   ],
+   "pre_vitals": [
+    1,
+    0,
+    0
+   ]
+  }
+ },
+ "files": [
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5000,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "days_unread",
+     "source": "NHA",
+     "day": "2026-07-03",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": false
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "treatment",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5001,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5002,
+    "package": "MG004A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "ns1"
+     },
+     {
+      "kind": "no_reg",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "ns1",
+     "state": "fix",
+     "ticks": true
+    },
+    {
+     "kind": "no_reg",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "smear",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "clinical_notes"
+   ],
+   "truth": {
+    "seed": 5003,
+    "package": "MG001A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 2
+     },
+     {
+      "kind": "diagnosis",
+      "page": 3
+     },
+     {
+      "kind": "missing",
+      "doc": "lft"
+     }
+    ],
+    "odd_headings": [
+     "clinical_notes"
+    ],
+    "pages": [
+     {
+      "kind": "esr",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "look",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "lft",
+     "state": "look",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "clinical_notes",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "lft",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "esr",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "smear",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5004,
+    "package": "MG004A",
+    "stage": "preauth",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "smear",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5005,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 5
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": true
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "treatment",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "treatment",
+     "clear": false
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5006,
+    "package": "MG001A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 5
+     },
+     {
+      "kind": "diagnosis",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     },
+     {
+      "kind": "esr",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "smear",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "esr",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5007,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "no_reg",
+      "page": 2
+     },
+     {
+      "kind": "missing",
+      "doc": "icp"
+     },
+     {
+      "kind": "age",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "fix",
+     "ticks": true
+    },
+    {
+     "kind": "age",
+     "page": 1,
+     "state": "look",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "dialysis_chart"
+   ],
+   "truth": {
+    "seed": 5008,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [
+     "dialysis_chart"
+    ],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL22",
+     "doc": "dialysis_chart",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "kft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "ot_notes"
+   ],
+   "truth": {
+    "seed": 5009,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "day_missing",
+      "day": "2026-06-08",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": true
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "day_missing",
+     "day": "2026-06-08",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "ot_notes",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ot_notes",
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5010,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 5
+     },
+     {
+      "kind": "discharge_gap",
+      "part": "investigations",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "discharge_gap",
+     "part": "investigations",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "days_unread",
+     "source": "NHA",
+     "day": "2026-04-22",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "treatment",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "treatment",
+    "discharge"
+   ],
+   "truth": {
+    "seed": 5011,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "icp"
+     },
+     {
+      "kind": "name",
+      "page": 2
+     },
+     {
+      "kind": "discharge_gap",
+      "part": "investigations",
+      "page": 3
+     }
+    ],
+    "odd_headings": [
+     "treatment",
+     "discharge"
+    ],
+    "pages": [
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": true
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "look",
+     "ticks": true
+    },
+    {
+     "kind": "name",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "discharge_gap",
+     "part": "investigations",
+     "page": 3,
+     "state": "look",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "icp",
+     "pages": [
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "treatment",
+     "pages": [
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "discharge",
+     "pages": [
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [],
+     "discharged": [],
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "dialysis_chart"
+   ],
+   "truth": {
+    "seed": 5012,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": true
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL22",
+     "doc": "dialysis_chart",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": null,
+     "clear": false
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5013,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "discharge_gap",
+      "part": "treatment_given",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "discharge_gap",
+     "part": "treatment_given",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5014,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 4
+     },
+     {
+      "kind": "name",
+      "page": 6
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "name",
+     "page": 6,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "lft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5015,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 5
+     },
+     {
+      "kind": "no_reg",
+      "page": 6
+     },
+     {
+      "kind": "continue_all",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 6,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "continue_all",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5016,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5017,
+    "package": "SG032A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "proctoscopy",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "proctoscopy",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5018,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 4
+     },
+     {
+      "kind": "missing",
+      "doc": "dialysis_chart"
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "dialysis_chart",
+     "state": "fix",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "kft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5019,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 1
+     },
+     {
+      "kind": "day_missing",
+      "day": "2026-11-24",
+      "page": 5
+     },
+     {
+      "kind": "no_reg",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "day_missing",
+     "day": "2026-11-24",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5020,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-01-20"
+     ],
+     "discharged": [],
+     "pages": [
+      3,
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "acknowledgement",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5021,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL10",
+     "doc": "icp",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5022,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 4
+     },
+     {
+      "kind": "day_missing",
+      "day": "2026-01-25",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "day_missing",
+     "day": "2026-01-25",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "surgery_photo",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5023,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "acknowledgement"
+     },
+     {
+      "kind": "diagnosis",
+      "page": 2
+     },
+     {
+      "kind": "name",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "acknowledgement",
+     "state": "fix",
+     "ticks": true
+    },
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "name",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-06-22"
+     ],
+     "discharged": [],
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "vaccine_bill",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5024,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": true
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": true
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "clinical_notes",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    },
+    {
+     "state": "look",
+     "code": "doses",
+     "source": "HP",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [],
+     "discharged": [],
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "acknowledgement",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": false
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5025,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "no_reg",
+      "page": 1
+     }
+    ],
+    "odd_headings": [
+     "icp"
+    ],
+    "pages": [
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "no_reg",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL4",
+     "doc": "icp",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5026,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "day_missing",
+      "day": "2026-02-17",
+      "page": 1
+     },
+     {
+      "kind": "missing",
+      "doc": "surgery_photo"
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "day_missing",
+     "day": "2026-02-17",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "surgery_photo",
+     "state": "fix",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "ot_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5027,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 3
+     },
+     {
+      "kind": "day_missing",
+      "day": "2026-08-03",
+      "page": 2
+     },
+     {
+      "kind": "no_reg",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "day_missing",
+     "day": "2026-08-03",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "discharge"
+   ],
+   "truth": {
+    "seed": 5028,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [
+     "discharge"
+    ],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "discharge",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-09-24"
+     ],
+     "discharged": [],
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "dialysis_chart",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "discharge"
+   ],
+   "truth": {
+    "seed": 5029,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "icp"
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "fix",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5030,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "treatment"
+     },
+     {
+      "kind": "diagnosis",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": true
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "treatment",
+     "state": "fix",
+     "ticks": true
+    },
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "days_unread",
+     "source": "NHA",
+     "day": "2026-11-04",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": false
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5031,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 4
+     },
+     {
+      "kind": "doses",
+      "page": 2
+     },
+     {
+      "kind": "missing",
+      "doc": "acknowledgement"
+     }
+    ],
+    "odd_headings": [
+     "icp"
+    ],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "doses",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "acknowledgement",
+     "state": "look",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "icp",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "acknowledgement",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-11-03"
+     ],
+     "discharged": [],
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "vaccine_bill",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5032,
+    "package": "MG001A",
+    "stage": "preauth",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "esr",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": true
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "clinical_notes",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "esr",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "smear",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "clinical_notes",
+     "clear": false
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "lft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5033,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "clinical_notes"
+   ],
+   "truth": {
+    "seed": 5034,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 2
+     }
+    ],
+    "odd_headings": [
+     "clinical_notes"
+    ],
+    "pages": [
+     {
+      "kind": "bite_photo",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "look",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "clinical_notes",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "bite_photo",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": null,
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "dialysis_chart"
+   ],
+   "truth": {
+    "seed": 5035,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 1
+     },
+     {
+      "kind": "missing",
+      "doc": "discharge"
+     },
+     {
+      "kind": "post_vitals",
+      "page": 2
+     }
+    ],
+    "odd_headings": [
+     "dialysis_chart"
+    ],
+    "pages": [
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "discharge",
+     "state": "look",
+     "ticks": true
+    },
+    {
+     "kind": "post_vitals",
+     "page": 2,
+     "state": "look",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL22",
+     "doc": "dialysis_chart",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "discharge",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-08-24"
+     ],
+     "discharged": [],
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5036,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "dialysis_chart",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "kft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5037,
+    "package": "MG001A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": true
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     },
+     {
+      "kind": "esr",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "clinical_notes",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "smear",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "esr",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5038,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "discharge"
+     },
+     {
+      "kind": "name",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "discharge",
+     "state": "fix",
+     "ticks": true
+    },
+    {
+     "kind": "name",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-04-20"
+     ],
+     "discharged": [],
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "ot_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5039,
+    "package": "MG072A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 3
+     },
+     {
+      "kind": "no_reg",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": true
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5040,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "dialysis_chart",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5041,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "discharge_gap",
+      "part": "investigations",
+      "page": 4
+     }
+    ],
+    "odd_headings": [
+     "icp"
+    ],
+    "pages": [
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "discharge_gap",
+     "part": "investigations",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL10",
+     "doc": "icp",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "lft"
+   ],
+   "truth": {
+    "seed": 5042,
+    "package": "MG001A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 3
+     },
+     {
+      "kind": "name",
+      "page": 5
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": true
+     },
+     {
+      "kind": "esr",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 3,
+     "state": "look",
+     "ticks": null
+    },
+    {
+     "kind": "name",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "lft",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 4,
+     "kind": "esr",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "smear",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "cbc"
+   ],
+   "truth": {
+    "seed": 5043,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 3
+     },
+     {
+      "kind": "day_missing",
+      "day": "2026-07-24",
+      "page": 5
+     },
+     {
+      "kind": "no_reg",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "cbc",
+      "bad": true
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "day_missing",
+     "day": "2026-07-24",
+     "page": 5,
+     "state": "look",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL4",
+     "doc": "cbc",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "days_unread",
+     "source": "NHA",
+     "day": "2026-07-24",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "smear"
+   ],
+   "truth": {
+    "seed": 5044,
+    "package": "MG001A",
+    "stage": "preauth",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "smear",
+      "bad": true
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": true
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "esr",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "smear",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "clinical_notes",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "esr",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5045,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "discharge_gap",
+      "part": "treatment_given",
+      "page": 6
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "discharge_gap",
+     "part": "treatment_given",
+     "page": 6,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5046,
+    "package": "MG072A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "no_reg",
+      "page": 2
+     },
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "kft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5047,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "discharge_gap",
+      "part": "investigations",
+      "page": 2
+     },
+     {
+      "kind": "day_missing",
+      "day": "2026-11-17",
+      "page": 3
+     },
+     {
+      "kind": "missing",
+      "doc": "surgery_photo"
+     }
+    ],
+    "odd_headings": [
+     "icp"
+    ],
+    "pages": [
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "discharge_gap",
+     "part": "investigations",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "day_missing",
+     "day": "2026-11-17",
+     "page": 3,
+     "state": "look",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "surgery_photo",
+     "state": "look",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL10",
+     "doc": "icp",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5048,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5049,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "dialysis_chart",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5050,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     },
+     {
+      "kind": "no_reg",
+      "page": 5
+     }
+    ],
+    "odd_headings": [
+     "icp"
+    ],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": true
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "icp",
+     "pages": [
+      2,
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 4,
+     "kind": "dialysis_chart",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "kft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp",
+    "treatment"
+   ],
+   "truth": {
+    "seed": 5051,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "no_reg",
+      "page": 3
+     },
+     {
+      "kind": "name",
+      "page": 2
+     },
+     {
+      "kind": "missing",
+      "doc": "discharge"
+     }
+    ],
+    "odd_headings": [
+     "icp",
+     "treatment"
+    ],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "no_reg",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "name",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "discharge",
+     "state": "look",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "icp",
+     "pages": [
+      4,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "treatment",
+     "pages": [
+      4,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "discharge",
+     "pages": [
+      4,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [],
+     "discharged": [],
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": null,
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "acknowledgement"
+   ],
+   "truth": {
+    "seed": 5052,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": true
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "acknowledgement",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-05-06"
+     ],
+     "discharged": [],
+     "pages": [
+      3,
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp"
+   ],
+   "truth": {
+    "seed": 5053,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 2
+     }
+    ],
+    "odd_headings": [
+     "icp"
+    ],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": true
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 2,
+     "state": "look",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "icp",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "treatment",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "treatment",
+     "clear": false
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5054,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 5
+     },
+     {
+      "kind": "age",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "age",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5055,
+    "package": "MG004A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 2
+     },
+     {
+      "kind": "no_reg",
+      "page": 5
+     },
+     {
+      "kind": "diagnosis",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "diagnosis",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "smear",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "vaccine_bill"
+   ],
+   "truth": {
+    "seed": 5056,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "vaccine_bill",
+      "bad": true
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "vaccine_bill",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-04-18"
+     ],
+     "discharged": [],
+     "pages": [
+      2,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "acknowledgement",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5057,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "bite_photo",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "bite_photo",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5058,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 2
+     },
+     {
+      "kind": "diagnosis",
+      "page": 5
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 2,
+     "state": "silent",
+     "ticks": null
+    },
+    {
+     "kind": "diagnosis",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [
+    {
+     "state": "fix",
+     "code": "name_differs",
+     "source": "NHA",
+     "pages": [
+      5
+     ],
+     "here": "meena siddiqui",
+     "usual": "meeni siddiqui"
+    }
+   ],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      3,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5059,
+    "package": "MG004A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "no_reg",
+      "page": 2
+     },
+     {
+      "kind": "age",
+      "page": 3
+     },
+     {
+      "kind": "name",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "smear",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "age",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "name",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "smear",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5060,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5061,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-08-21"
+     ],
+     "discharged": [],
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "acknowledgement",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5062,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "bite_photo",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "bite_photo",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5063,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "continue_all",
+      "page": 5
+     },
+     {
+      "kind": "diagnosis",
+      "page": 3
+     },
+     {
+      "kind": "age",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "continue_all",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "age",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5064,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-10-08"
+     ],
+     "discharged": [],
+     "pages": [
+      1,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "acknowledgement",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5065,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "ns1",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5066,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "discharge_gap",
+      "part": "advice",
+      "page": 3
+     },
+     {
+      "kind": "pre_vitals",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "discharge_gap",
+     "part": "advice",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "pre_vitals",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "dialysis_chart",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5067,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 2
+     },
+     {
+      "kind": "continue_all",
+      "page": 3
+     },
+     {
+      "kind": "discharge_gap",
+      "part": "investigations",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "continue_all",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "discharge_gap",
+     "part": "investigations",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5068,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-09-21"
+     ],
+     "discharged": [],
+     "pages": [
+      1,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "acknowledgement",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5069,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "continue_all",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "continue_all",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "ot_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5070,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "no_reg",
+      "page": 2
+     },
+     {
+      "kind": "discharge_gap",
+      "part": "treatment_given",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "discharge_gap",
+     "part": "treatment_given",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "treatment"
+   ],
+   "truth": {
+    "seed": 5071,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 3
+     },
+     {
+      "kind": "no_reg",
+      "page": 2
+     },
+     {
+      "kind": "missing",
+      "doc": "icp"
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "treatment",
+      "bad": true
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "fix",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "treatment",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "treatment",
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "ns1",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "icp",
+    "discharge"
+   ],
+   "truth": {
+    "seed": 5072,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": true
+     },
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": true
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "icp",
+     "pages": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "discharge",
+     "pages": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      4
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-06-22"
+     ],
+     "discharged": [],
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 5,
+     "kind": "treatment",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5073,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "no_reg",
+      "page": 5
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "no_reg",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "dialysis_chart",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "kft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5074,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 3
+     },
+     {
+      "kind": "missing",
+      "doc": "icp"
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "fix",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-01-20"
+     ],
+     "discharged": [],
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "acknowledgement",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5075,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 2
+     },
+     {
+      "kind": "name",
+      "page": 4
+     },
+     {
+      "kind": "missing",
+      "doc": "icp"
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "name",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "fix",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5076,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "ns1",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5077,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "day_missing",
+      "day": "2026-08-21",
+      "page": 4
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": true
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "day_missing",
+     "day": "2026-08-21",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "ot_notes",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ot_notes",
+     "clear": false
+    },
+    {
+     "number": 3,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5078,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "bite_photo",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "bite_photo",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5079,
+    "package": "MG072A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 2
+     },
+     {
+      "kind": "no_reg",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5080,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": true
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "unclear_page",
+     "source": null,
+     "doc": "icp",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": false
+    },
+    {
+     "number": 4,
+     "kind": "dialysis_chart",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5081,
+    "package": "SG032A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "proctoscopy",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "proctoscopy",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "vaccine_bill"
+   ],
+   "truth": {
+    "seed": 5082,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 4
+     },
+     {
+      "kind": "name",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": true
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 4,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "name",
+     "page": 3,
+     "state": "look",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "vaccine_bill",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-08-14"
+     ],
+     "discharged": [],
+     "pages": [
+      1,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "acknowledgement",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 4,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5083,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "bite_photo",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "bite_photo",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5084,
+    "package": "SG032A",
+    "stage": "preauth",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "proctoscopy",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "proctoscopy",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5085,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-03-02"
+     ],
+     "discharged": [],
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "acknowledgement",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "vaccine_bill",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5086,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "age",
+      "page": 5
+     },
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "ns1",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "age",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "ns1",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5087,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "bite_photo",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "bite_photo",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5088,
+    "package": "SG032A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "ot_notes",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "surgery_photo",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "KL10",
+     "doc": "surgery_photo",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "ot_notes",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "surgery_photo",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5089,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "icp"
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "fix",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "treatment",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5090,
+    "package": "SG032A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     },
+     {
+      "kind": "no_reg",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "proctoscopy",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "proctoscopy",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5091,
+    "package": "MG004A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "missing",
+      "doc": "treatment"
+     },
+     {
+      "kind": "continue_all",
+      "page": 5
+     },
+     {
+      "kind": "age",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "ns1",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "missing",
+     "doc": "treatment",
+     "state": "fix",
+     "ticks": true
+    },
+    {
+     "kind": "continue_all",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "age",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "ns1",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5092,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2,
+      5
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "cbc",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "icp",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "clinical_notes"
+   ],
+   "truth": {
+    "seed": 5093,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 2
+     }
+    ],
+    "odd_headings": [
+     "clinical_notes"
+    ],
+    "pages": [
+     {
+      "kind": "bite_photo",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 2,
+     "state": "look",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "clinical_notes",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "bite_photo",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": null,
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5094,
+    "package": "MG001A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 5
+     },
+     {
+      "kind": "continue_all",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "treatment",
+      "bad": false
+     },
+     {
+      "kind": "lft",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "cbc",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 5,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "continue_all",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "treatment",
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "lft",
+     "clear": true
+    },
+    {
+     "number": 5,
+     "kind": "discharge",
+     "clear": true
+    },
+    {
+     "number": 6,
+     "kind": "cbc",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5095,
+    "package": "MG072A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 1
+     },
+     {
+      "kind": "no_reg",
+      "page": 2
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 1,
+     "state": "fix",
+     "ticks": null
+    },
+    {
+     "kind": "no_reg",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "clinical_notes",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "kft",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "clinical_notes"
+   ],
+   "truth": {
+    "seed": 5096,
+    "package": "SG032A",
+    "stage": "preauth",
+    "mistakes": [],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "clinical_notes",
+      "bad": true
+     },
+     {
+      "kind": "proctoscopy",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "KL10",
+     "doc": "clinical_notes",
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      1
+     ]
+    },
+    {
+     "state": "look",
+     "code": "name_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "sex_unread",
+     "source": "NHA",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": null,
+     "clear": false
+    },
+    {
+     "number": 2,
+     "kind": "proctoscopy",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "acknowledgement"
+   ],
+   "truth": {
+    "seed": 5097,
+    "package": "ER003A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "name",
+      "page": 2
+     }
+    ],
+    "odd_headings": [
+     "acknowledgement"
+    ],
+    "pages": [
+     {
+      "kind": "icp",
+      "bad": false
+     },
+     {
+      "kind": "vaccine_bill",
+      "bad": false
+     },
+     {
+      "kind": "acknowledgement",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "name",
+     "page": 2,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "acknowledgement",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [
+      "2026-07-11"
+     ],
+     "discharged": [],
+     "pages": [
+      1,
+      4
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "icp",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "vaccine_bill",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [
+    "discharge"
+   ],
+   "truth": {
+    "seed": 5098,
+    "package": "MG072A",
+    "stage": "claim",
+    "mistakes": [
+     {
+      "kind": "discharge_gap",
+      "part": "investigations",
+      "page": 3
+     },
+     {
+      "kind": "missing",
+      "doc": "icp"
+     }
+    ],
+    "odd_headings": [
+     "discharge"
+    ],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "kft",
+      "bad": false
+     },
+     {
+      "kind": "discharge",
+      "bad": false
+     },
+     {
+      "kind": "dialysis_chart",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "discharge_gap",
+     "part": "investigations",
+     "page": 3,
+     "state": "look",
+     "ticks": null
+    },
+    {
+     "kind": "missing",
+     "doc": "icp",
+     "state": "look",
+     "ticks": true
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "icp",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "maybe_missing",
+     "source": "HP",
+     "doc": "discharge",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "unknown_page",
+     "source": null,
+     "pages": [
+      3
+     ]
+    },
+    {
+     "state": "look",
+     "code": "age_unread",
+     "source": "NHA",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "state": "look",
+     "code": "diagnosis_unread",
+     "source": "NHA",
+     "pages": []
+    },
+    {
+     "state": "look",
+     "code": "stay_dates",
+     "source": "NHA",
+     "admitted": [],
+     "discharged": [],
+     "pages": []
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "kft",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": null,
+     "clear": true
+    },
+    {
+     "number": 4,
+     "kind": "dialysis_chart",
+     "clear": true
+    }
+   ]
+  },
+  {
+   "checklist_wrongly_missing": [],
+   "truth": {
+    "seed": 5099,
+    "package": "ER003A",
+    "stage": "preauth",
+    "mistakes": [
+     {
+      "kind": "diagnosis",
+      "page": 3
+     }
+    ],
+    "odd_headings": [],
+    "pages": [
+     {
+      "kind": "other",
+      "bad": false
+     },
+     {
+      "kind": "bite_photo",
+      "bad": false
+     },
+     {
+      "kind": "clinical_notes",
+      "bad": false
+     }
+    ]
+   },
+   "mistakes": [
+    {
+     "kind": "diagnosis",
+     "page": 3,
+     "state": "fix",
+     "ticks": null
+    }
+   ],
+   "false": [],
+   "look": [
+    {
+     "state": "look",
+     "code": "photo",
+     "source": "HP",
+     "doc": "bite_photo",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "pages": [
+    {
+     "number": 1,
+     "kind": "other",
+     "clear": true
+    },
+    {
+     "number": 2,
+     "kind": "bite_photo",
+     "clear": true
+    },
+    {
+     "number": 3,
+     "kind": "clinical_notes",
+     "clear": true
+    }
+   ]
+  }
+ ]
+}

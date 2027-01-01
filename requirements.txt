@@ -1,0 +1,3 @@
+pillow
+numpy
+# also needs the tesseract program: apt install tesseract-ocr
