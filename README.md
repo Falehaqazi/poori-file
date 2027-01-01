@@ -6,11 +6,15 @@ A small hospital's insurance desk photographs the papers in an Ayushman Bharat (
 
 ## Try it
 
+The demo is at https://falehaqazi.github.io/poori-file/. Open it and press one of the two made-up files.
+
+To run it yourself:
+
 ```
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000 and press one of the two made-up files. It needs the internet the first time, to load the text reader. The photos are read in the browser and are not uploaded.
+Then open http://localhost:8000. It needs the internet the first time, to load the text reader. The photos are read in the browser and are not uploaded.
 
 Or from the command line, with Tesseract installed (`apt install tesseract-ocr`):
 
